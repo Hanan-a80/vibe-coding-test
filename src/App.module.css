@@ -1,0 +1,30 @@
+.appContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-light);
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 260px; /* Width of Sidebar */
+  transition: var(--transition);
+}
+
+.dashboardWrapper {
+  padding: 30px;
+  flex: 1;
+}
+
+@media (max-width: 1024px) {
+  .mainContent {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboardWrapper {
+    padding: 20px;
+  }
+}
